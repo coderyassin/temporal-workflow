@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: order-service
+
+temporal:
+  connection:
+    target: 192.168.11.108:7233
+  namespace: default
+  workers:
+    - task-queue: order-queue
+      workflow-classes:
+        - org.yascode.order_service.workflow.interne.OrderWorkflowImpl
+      activity-beans:
+        - paymentActivityImpl
+        - inventoryActivityImpl
+        - shippingActivityImpl
+        - notificationActivityImpl
