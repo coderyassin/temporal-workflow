@@ -1,11 +1,11 @@
-package org.yascode.order_service.workflow;
+package org.yascode.order_service.workflow.order;
 
 import io.temporal.workflow.QueryMethod;
 import io.temporal.workflow.SignalMethod;
 import io.temporal.workflow.WorkflowInterface;
 import io.temporal.workflow.WorkflowMethod;
-import org.yascode.order_service.model.Order;
-import org.yascode.order_service.model.OrderStatus;
+import org.yascode.order_service.model.order.Order;
+import org.yascode.order_service.model.order.OrderStatus;
 
 @WorkflowInterface
 public interface OrderWorkflow {

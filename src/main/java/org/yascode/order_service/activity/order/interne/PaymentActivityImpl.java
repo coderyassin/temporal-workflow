@@ -1,10 +1,10 @@
-package org.yascode.order_service.activity.interne;
+package org.yascode.order_service.activity.order.interne;
 
 import io.temporal.failure.ApplicationFailure;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;
-import org.yascode.order_service.activity.PaymentActivity;
+import org.yascode.order_service.activity.order.PaymentActivity;
 
 import java.util.UUID;
 

@@ -1,4 +1,4 @@
-package org.yascode.order_service.model;
+package org.yascode.order_service.model.order;
 
 import lombok.*;
 

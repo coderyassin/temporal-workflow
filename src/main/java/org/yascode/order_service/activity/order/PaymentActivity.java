@@ -1,4 +1,4 @@
-package org.yascode.order_service.activity;
+package org.yascode.order_service.activity.order;
 
 import io.temporal.activity.ActivityInterface;
 import io.temporal.activity.ActivityMethod;

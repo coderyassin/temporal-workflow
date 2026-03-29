@@ -9,9 +9,19 @@ temporal:
   workers:
     - task-queue: order-queue
       workflow-classes:
-        - org.yascode.order_service.workflow.interne.OrderWorkflowImpl
+        - org.yascode.order_service.workflow.order.interne.OrderWorkflowImpl.java
       activity-beans:
         - paymentActivityImpl
         - inventoryActivityImpl
         - shippingActivityImpl
         - notificationActivityImpl
+    - task-queue: payment-queue
+      workflow-classes:
+        - org.yascode.order_service.workflow.payment.interne.PaymentWorkflowImpl
+      activity-beans:
+        - paymentActivitiesImpl
+
+logging:
+  level:
+    io:
+      temporal: DEBUG

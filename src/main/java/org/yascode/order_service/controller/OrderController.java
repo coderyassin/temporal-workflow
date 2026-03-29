@@ -7,10 +7,10 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.yascode.order_service.activity.interne.InventoryActivityImpl;
-import org.yascode.order_service.model.Order;
-import org.yascode.order_service.model.OrderStatus;
-import org.yascode.order_service.workflow.OrderWorkflow;
+import org.yascode.order_service.activity.order.interne.InventoryActivityImpl;
+import org.yascode.order_service.model.order.Order;
+import org.yascode.order_service.model.order.OrderStatus;
+import org.yascode.order_service.workflow.order.OrderWorkflow;
 
 import java.time.Duration;
 import java.util.Map;

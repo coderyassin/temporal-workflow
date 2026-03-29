@@ -1,20 +1,36 @@
-package org.yascode.order_service.workflow.interne;
+package org.yascode.order_service.workflow.order.interne;
 
 import io.temporal.activity.ActivityOptions;
 import io.temporal.common.RetryOptions;
 import io.temporal.failure.ApplicationFailure;
 import io.temporal.workflow.Workflow;
 import lombok.extern.slf4j.Slf4j;
-import org.yascode.order_service.activity.InventoryActivity;
-import org.yascode.order_service.activity.NotificationActivity;
-import org.yascode.order_service.activity.PaymentActivity;
-import org.yascode.order_service.activity.ShippingActivity;
-import org.yascode.order_service.model.Order;
-import org.yascode.order_service.model.OrderStatus;
-import org.yascode.order_service.workflow.OrderWorkflow;
+import org.yascode.order_service.activity.order.InventoryActivity;
+import org.yascode.order_service.activity.order.NotificationActivity;
+import org.yascode.order_service.activity.order.PaymentActivity;
+import org.yascode.order_service.activity.order.ShippingActivity;
+import org.yascode.order_service.model.order.Order;
+import org.yascode.order_service.model.order.OrderStatus;
+import org.yascode.order_service.workflow.order.OrderWorkflow;
 
 import java.time.Duration;
 
+/**
+ * Orchestrates the complete order processing workflow.
+ *
+ * <p>The workflow executes the following activities in sequence:</p>
+ * <pre>
+ * OrderWorkflow
+ * ├── PaymentActivity
+ * ├── InventoryActivity
+ * ├── ShippingActivity
+ * └── NotificationActivity
+ * </pre>
+ *
+ * @author Yassin MELLOUKI
+ * @since 28/03/2026
+ * @version 1.0
+ */
 @Slf4j
 public class OrderWorkflowImpl implements OrderWorkflow {
 

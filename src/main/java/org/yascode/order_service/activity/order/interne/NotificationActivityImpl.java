@@ -1,9 +1,9 @@
-package org.yascode.order_service.activity.interne;
+package org.yascode.order_service.activity.order.interne;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;
-import org.yascode.order_service.activity.NotificationActivity;
+import org.yascode.order_service.activity.order.NotificationActivity;
 
 @Component
 public class NotificationActivityImpl implements NotificationActivity {
